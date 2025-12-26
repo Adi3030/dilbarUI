@@ -71,3 +71,7 @@ struct SideMenuView: View {
 }
 
  
+#Preview {
+    SignupView()
+}
+
